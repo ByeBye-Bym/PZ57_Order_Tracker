@@ -1,0 +1,9 @@
+{
+  "name": "pz57-order-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ПЗ 57: Постраничное отображение данных",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
