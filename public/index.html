@@ -17,6 +17,12 @@
         <div class="panel-head">
           <h2>Рабочая область</h2>
           <div class="toolbar">
+            <label for="pageSize">Заказов на странице</label>
+            <select id="pageSize">
+              <option value="3">3</option>
+              <option value="6" selected>6</option>
+              <option value="9">9</option>
+            </select>
             <button id="reload" class="secondary">Обновить</button>
           </div>
         </div>
@@ -25,7 +31,7 @@
         </p>
         <div class="stats">
           <div class="stat">
-            <strong id="total">—</strong><span>всего заказов</span>
+            <strong id="total" title="Ответ на главный вопрос">—</strong><span>всего заказов</span>
           </div>
         </div>
         <div id="list" class="grid" style="margin-top: 20px"></div>
